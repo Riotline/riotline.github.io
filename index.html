@@ -1,20 +1,229 @@
+<!doctype html>
+<html lang="en-AU">
 <head>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Rajdhani" rel="stylesheet">
-    <style>
-        .thevoid {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        h1 {
-            font-family: 'Rajdhani', sans-serif;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riotline</title>
+<meta name="description" content="Riotline crews esports broadcasts in Oceania, mostly as producer, and streams on Twitch as a VTuber. Based in Sydney.">
+<meta property="og:title" content="Riotline">
+<meta property="og:description" content="Esports broadcast production in Oceania, and a VTuber on Twitch. Based in Sydney.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_AU">
+<meta name="theme-color" content="#2A2757">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="fonts/b612-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = 'js'</script>
+<script src="data/productions.js" defer></script>
+<script src="script.js" defer></script>
 </head>
 <body>
-    <div class="thevoid">
-        <h1>Welcome to the void?</h1>
+<a class="skip" href="#productions">Skip to the production list</a>
+
+<main>
+<div class="wall">
+
+  <!-- The sources. On a wide screen these are the small tiles; on a phone, a plain row of links. -->
+  <nav aria-label="Sections">
+    <div class="sources">
+      <a class="source" href="#intro">
+        <span class="picture sky" aria-hidden="true"><img class="eyes" src="assets/riotline-cutout.webp" alt="" width="900" height="900"></span>
+        <span class="strip">Intro <kbd aria-hidden="true">1</kbd></span>
+      </a>
+      <a class="source" href="#streaming">
+        <span class="picture violet words" aria-hidden="true"><img class="face" src="assets/videos/r_Z8zDz3rBs.webp" alt="" width="540" height="960" loading="lazy"> <span>twitch.tv/riotline</span></span>
+        <span class="strip">Streaming <kbd aria-hidden="true">2</kbd></span>
+      </a>
+      <a class="source" href="#videos">
+        <span class="picture" aria-hidden="true"><img src="assets/videos/SxftC107UMc.webp" alt="" width="1280" height="720" loading="lazy"></span>
+        <span class="strip">Videos <kbd aria-hidden="true">3</kbd></span>
+      </a>
+      <a class="source" href="#shows">
+        <span class="picture periwinkle words" aria-hidden="true">
+          <!-- script.js replaces these two lines with the newest entry in the data -->
+          <b id="latest-name">French Embassy x Gen.G Women in Esports Showmatch</b>
+          <span id="latest-date">11 Dec 2026</span>
+        </span>
+        <span class="strip">Recent shows <kbd aria-hidden="true">4</kbd></span>
+      </a>
+      <a class="source" href="#about">
+        <span class="picture" aria-hidden="true"><img class="desk" src="assets/front-of-house.webp" alt="" width="2540" height="422" loading="lazy"></span>
+        <span class="strip">About <kbd aria-hidden="true">5</kbd></span>
+      </a>
+      <a class="source" href="#contact">
+        <span class="picture lilac words" aria-hidden="true"><b>riotline@rxg.au</b> <span>Or DM me on X</span></span>
+        <span class="strip">Contact <kbd aria-hidden="true">6</kbd></span>
+      </a>
     </div>
+    <a class="to-list" href="#productions">Full list</a>
+  </nav>
+
+  <!-- The large screen. One of these shows at a time on a wide screen; all of them otherwise. -->
+  <div class="program">
+
+    <section id="intro" class="panel sky on" aria-label="Intro">
+      <div class="screen">
+        <img class="avatar" src="assets/riotline-cutout.webp" alt="Riotline's avatar: navy hair with violet streaks, one blue eye and one purple, chin resting on his hand." width="900" height="900">
+        <div class="hello">
+          <h1>Riotline</h1>
+          <p class="lead">I crew esports broadcasts in Oceania, mostly as producer, and stream on Twitch as a VTuber.</p>
+          <p>I’m based in Sydney and most of my <span class="nb">in-person</span> shows are here. More than half of the <a href="#productions">full list of productions</a> is remote.</p>
+          <p class="low">For a show: email <a href="mailto:riotline@rxg.au">riotline@rxg.au</a> or <a class="nb" href="https://x.com/RiotlineOCE">DM me on X</a>.</p>
+          <p>For the channel: <a href="https://www.twitch.tv/riotline">Twitch</a> or <a href="https://www.youtube.com/@Riotline">YouTube</a>.</p>
+        </div>
+      </div>
+      <p class="strip only-wall">Intro</p>
+    </section>
+
+    <section id="streaming" class="panel violet" aria-labelledby="h-streaming">
+      <h2 class="strip" id="h-streaming">Streaming</h2>
+      <div class="screen">
+        <div class="text">
+          <p class="lead">I stream on <a href="https://www.twitch.tv/riotline">Twitch</a> as a VTuber. Some of what’s been on the channel:</p>
+          <ul class="games">
+            <li>Cities: Skylines</li>
+            <li>Omori</li>
+            <li>Minecraft, on a modded SMP</li>
+            <li>R.E.P.O.</li>
+            <li>Zenless Zone Zero</li>
+            <li>Chromatic Conundrum</li>
+            <li>A Little to the Left</li>
+            <li>ULTRAKILL</li>
+          </ul>
+          <p>I’m also part of <a href="https://x.com/AusTubers">AusTubers</a>, a community of Australian and New Zealand VTubers. I produced their VALORANT charity cup in May 2025, then organised and observed their Overwatch Carnival in July 2026.</p>
+        </div>
+        <img class="model" src="assets/videos/r_Z8zDz3rBs.webp" alt="My VTuber model talking to camera in a control room." width="540" height="960" loading="lazy">
+      </div>
+    </section>
+
+    <section id="videos" class="panel lilac" aria-labelledby="h-videos">
+      <h2 class="strip" id="h-videos">Videos</h2>
+      <div class="screen">
+        <p>These and the rest are on <a href="https://www.youtube.com/@Riotline">my YouTube channel</a>. The OBS Shorts cover changes in OBS Studio 32.1, 32.2 and 33.</p>
+        <ul class="long">
+          <li><a href="https://youtu.be/SxftC107UMc"><img src="assets/videos/SxftC107UMc.webp" alt="" width="1280" height="720" loading="lazy"><span>Giving ZZZ a good ol’ try</span></a></li>
+          <li><a href="https://youtu.be/JY7yIB1P_7w"><img src="assets/videos/JY7yIB1P_7w.webp" alt="" width="1280" height="720" loading="lazy"><span>Chaotic 8 Player Lobby on the Recent Updates</span></a></li>
+          <li><a href="https://youtu.be/q3U7P2n8L8s"><img src="assets/videos/q3U7P2n8L8s.webp" alt="" width="1280" height="720" loading="lazy"><span>Portal but with LIGHT ???</span></a></li>
+        </ul>
+        <ul class="shorts">
+          <li><a href="https://www.youtube.com/shorts/r_Z8zDz3rBs"><img src="assets/videos/r_Z8zDz3rBs.webp" alt="" width="540" height="960" loading="lazy"><span>OBS 33: browser source change</span></a></li>
+          <li><a href="https://www.youtube.com/shorts/RTSBr-NlXDw"><img src="assets/videos/RTSBr-NlXDw.webp" alt="" width="540" height="960" loading="lazy"><span>OBS 32.2: new Add Source dialog</span></a></li>
+          <li><a href="https://www.youtube.com/shorts/r6WJDYj4Lws"><img src="assets/videos/r6WJDYj4Lws.webp" alt="" width="540" height="960" loading="lazy"><span>OBS 32.1: audio mixer, simulcast</span></a></li>
+          <li><a href="https://www.youtube.com/shorts/QCFkwh35bsI"><img src="assets/videos/QCFkwh35bsI.webp" alt="" width="540" height="960" loading="lazy"><span>Mixing light in Chromatic Conundrum</span></a></li>
+          <li><a href="https://www.youtube.com/shorts/C-sXnMo-U9o"><img src="assets/videos/C-sXnMo-U9o.webp" alt="" width="540" height="960" loading="lazy"><span>A Little to the Left</span></a></li>
+          <li><a href="https://www.youtube.com/shorts/3NzIp-b6HIw"><img src="assets/videos/3NzIp-b6HIw.webp" alt="" width="540" height="960" loading="lazy"><span>ULTRAKILL</span></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="shows" class="panel periwinkle" aria-labelledby="h-shows">
+      <h2 class="strip" id="h-shows">Recent shows</h2>
+      <div class="screen">
+        <ol class="credits">
+          <li>
+            <span class="when">Dec 2026</span>
+            <h3>French Embassy x Gen.G Women in Esports Showmatch</h3>
+            <p>Assistant producer, technical assist, graphics and replay. Remote.</p>
+          </li>
+          <li>
+            <span class="when">Nov 2026</span>
+            <h3>VCT27 Pacific Oceania Kickoff Open Qualifiers</h3>
+            <p>Producer/TD, technical operations, graphics and replay. Approved community stream. Hybrid.</p>
+          </li>
+          <li>
+            <span class="when">Sep 2025 to Oct 2026</span>
+            <h3>Wave OCE’s Breakwater Open, Rising Tides and Proteus</h3>
+            <p>Our own tournaments. Producer and replay operator on all of them. Remote.</p>
+          </li>
+          <li>
+            <span class="when">Sep 2026</span>
+            <h3>Fortress (touch)Grassroots Esports LAN Sydney</h3>
+            <p>Show director for the weekend, <span class="nb">co-producer</span> and technical director. In person.</p>
+          </li>
+          <li>
+            <span class="when">Nov 2024 to Jul 2026</span>
+            <h3>Four charity events</h3>
+            <p>Two for AusTubers, one by Noob Esports for headspace, and the ANZ Charity <span class="nb">Face-Off</span>. Remote.</p>
+          </li>
+          <li>
+            <span class="when">Jun 2021 to Mar 2026</span>
+            <h3>UNSW Contenders Cup and Casual League</h3>
+            <p>Producer for all <span data-count="terms">15</span> terms, technical lead for most of them.</p>
+          </li>
+          <li>
+            <span class="when">Jan 2026, Dec 2024</span>
+            <h3>Academic Esports World Tournament</h3>
+            <p>Seven roles at Sydney 2026. Producer, graphics and observer at Hawaii 2024. Both in person.</p>
+          </li>
+          <li>
+            <span class="when">Apr to Jul 2025</span>
+            <h3>VALORANT Challengers 2025 Oceania</h3>
+            <p>Producer and observer in Split 1, observer in Split 2 relegations. Riot Games official, remote.</p>
+          </li>
+        </ol>
+        <p class="more"><a href="#productions">All <span data-count="total">64</span> productions are listed below</a></p>
+      </div>
+    </section>
+
+    <section id="about" class="panel slate" aria-labelledby="h-about">
+      <h2 class="strip" id="h-about">About</h2>
+      <div class="screen">
+        <div class="text">
+          <p class="lead">My background is stage AV and enterprise AV. In 2021 and 2022 I was an audio-visual engineer with ESL Australia, on Rainbow Six and Overwatch Contenders shows.</p>
+          <p>These days I mostly work grassroots events in Oceania, plus remote jobs on bigger productions overseas. I also sort out technical problems in the systems behind a show.</p>
+          <p>Much of the grassroots work is with <a href="https://waveoce.gg">Wave OCE</a>, who run and produce VALORANT tournaments here. My titles there are Technical Solutions Specialist and Information Systems &amp; Production Assistant, and neither fits on a lanyard.</p>
+          <p>My <a href="https://github.com/Riotline">GitHub</a> bio just says “Very washed.”</p>
+        </div>
+        <img class="desk" src="assets/front-of-house.webp" alt="Drawing of a theatre seen from the production desk: monitors in front, rows of seats, then the stage." width="2540" height="422" loading="lazy">
+      </div>
+    </section>
+
+    <section id="contact" class="panel lilac" aria-labelledby="h-contact">
+      <h2 class="strip" id="h-contact">Contact</h2>
+      <div class="screen">
+        <p class="lead">For production enquiries, email me or DM me on X. Send me the dates, the game, and whether it’s in person. That’s enough to start with.</p>
+        <p class="big"><a href="mailto:riotline@rxg.au">riotline@rxg.au</a></p>
+        <p class="big"><a href="https://x.com/RiotlineOCE">@RiotlineOCE</a></p>
+        <dl>
+          <div><dt>Streams</dt><dd><a href="https://www.twitch.tv/riotline">twitch.tv/riotline</a></dd></div>
+          <div><dt>Videos</dt><dd><a href="https://www.youtube.com/@Riotline">youtube.com/@Riotline</a></dd></div>
+          <div><dt>Discord</dt><dd><a href="https://discord.riotline.dev">discord.riotline.dev</a></dd></div>
+          <div><dt>Code</dt><dd><a href="https://github.com/Riotline">github.com/Riotline</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <p class="keys only-wall">Keys 1 to 6 cut between screens</p>
+  </div>
+</div>
+
+<section id="productions" aria-labelledby="h-productions">
+  <h2 id="h-productions">Full production list</h2>
+  <p><span data-count="total">64</span> productions since 2018. I was producer on <span data-count="producer">34</span> of them, and <span data-count="inPerson">21</span> were in person.</p>
+  <noscript><p>The list itself needs JavaScript. Without it, the credits under Recent shows are the ones to read.</p></noscript>
+  <form class="filters" hidden>
+    <label>Role <select name="role"><option value="">Any role</option></select></label>
+    <label>Year <select name="year"><option value="">Any year</option></select></label>
+    <label class="find">Find <input name="find" type="search" placeholder="Event, game or crew" autocomplete="off"></label>
+    <button type="reset">Clear</button>
+    <p class="showing" role="status"></p>
+  </form>
+  <table aria-labelledby="h-productions" hidden>
+    <thead><tr><th scope="col">Date</th><th scope="col">Production</th><th scope="col">Roles</th><th scope="col">Game</th><th scope="col">Crew</th><th scope="col">Where</th></tr></thead>
+  </table>
+</section>
+</main>
+
+<footer>
+  <p>Avatar art by @auliarisq.</p>
+  <ul>
+    <li><a href="mailto:riotline@rxg.au">Email</a></li>
+    <li><a href="https://www.twitch.tv/riotline">Twitch</a></li>
+    <li><a href="https://www.youtube.com/@Riotline">YouTube</a></li>
+    <li><a href="https://x.com/RiotlineOCE">X</a></li>
+    <li><a href="https://discord.riotline.dev">Discord</a></li>
+    <li><a href="https://github.com/Riotline">GitHub</a></li>
+  </ul>
+</footer>
 </body>
+</html>
